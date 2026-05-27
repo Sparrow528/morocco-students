@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1.0,user-scalable=no">
+<title>摩洛哥绿色金融研修班 · 学员名录</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:#f5f7fa;color:#1a1a2e;padding-bottom:60px}
+.header{background:linear-gradient(135deg,#1a365d,#2a5298);color:#fff;padding:28px 20px 20px;position:sticky;top:0;z-index:10}
+.header h1{font-size:20px;font-weight:700;margin-bottom:4px}
+.header .sub{font-size:13px;opacity:.8;margin-bottom:10px}
+.header .stats{display:flex;gap:16px;font-size:12px}
+.header .stats span{background:rgba(255,255,255,.15);padding:4px 12px;border-radius:12px}
+.search-bar{position:sticky;top:88px;z-index:9;padding:12px 16px;background:#f5f7fa}
+.search-bar input{width:100%;padding:10px 14px;border:1px solid #ddd;border-radius:10px;font-size:14px;outline:none;background:#fff;transition:border .2s}
+.search-bar input:focus{border-color:#2a5298;box-shadow:0 0 0 3px rgba(42,82,152,.1)}
+.container{padding:0 16px}
+.dept-group{margin-bottom:20px}
+.dept-header{font-size:14px;font-weight:700;color:#1a365d;padding:10px 14px;background:#e8edf5;border-radius:10px;margin-bottom:8px;display:flex;justify-content:space-between;align-items:center}
+.dept-header .count{font-size:12px;color:#666;font-weight:400}
+.student-card{background:#fff;border-radius:12px;padding:14px 16px;margin-bottom:8px;box-shadow:0 1px 4px rgba(0,0,0,.05);transition:box-shadow .2s;position:relative}
+.student-card:active{box-shadow:0 2px 8px rgba(0,0,0,.1)}
+.student-card .name-row{display:flex;align-items:center;gap:8px;margin-bottom:4px}
+.student-card .name{font-size:15px;font-weight:700}
+.student-card .name-en{font-size:13px;color:#888;font-weight:400}
+.student-card .gender{font-size:11px;padding:1px 8px;border-radius:8px}
+.gender-m{background:#e0f2fe;color:#0369a1}
+.gender-f{background:#fce4ec;color:#c62828}
+.student-card .title{font-size:14px;color:#2a5298;font-weight:600;margin-bottom:4px}
+.student-card .dept{font-size:12px;color:#666;margin-bottom:6px;line-height:1.5}
+.student-card .meta{display:flex;gap:12px;font-size:11px;color:#999;flex-wrap:wrap}
+.student-card .meta span{display:flex;align-items:center;gap:3px}
+.student-card .tag{display:inline-block;font-size:10px;padding:1px 8px;border-radius:8px;margin-left:4px}
+.tag-key{background:#fef3c7;color:#b8860b}
+.tag-star{background:#fce4ec;color:#c62828}
+.tag-func{background:#e6f7e6;color:#16a34a}
+.student-card .badge{position:absolute;top:14px;right:14px;font-size:10px;padding:2px 8px;border-radius:8px}
+.badge-green{background:#dcfce7;color:#16a34a}
+.badge-gold{background:#fef3c7;color:#b8860b}
+.badge-blue{background:#dbeafe;color:#2563eb}
+.key-person .student-card{border-left:3px solid #b8860b;background:#fffcf0}
+.related-box{background:#f0f4ff;border-radius:10px;padding:14px 16px;margin:16px 0;font-size:13px;color:#333;line-height:1.8}
+.related-box strong{color:#1a365d}
+.footer-note{text-align:center;padding:20px;font-size:11px;color:#999}
+.hidden{display:none}
+</style>
+</head>
+<body>
+
+<div class="header">
+  <h1>🇲🇦 摩洛哥绿色金融发展研修班</h1>
+  <div class="sub">学员名录 · 商务对接参考 · 2026年</div>
+  <div class="stats">
+    <span>👥 20人</span>
+    <span>🏛 8个部门</span>
+    <span>📅 5月</span>
+  </div>
+</div>
+
+<div class="search-bar">
+  <input type="text" id="searchInput" placeholder="🔍 搜索姓名、部门、职务…" oninput="filterStudents()">
+</div>
+
+<div class="container" id="studentList">
+
+  <!-- ===== 关键人物 ===== -->
+  <div class="dept-header" style="background:#fef3c7;color:#8B6914">⭐ 重点关注学员</div>
+
+  <div class="key-person student-card">
+    <div class="name-row">
+      <span class="name">Benmiloud Majdouline</span>
+      <span class="gender gender-f">女</span>
+      <span class="badge badge-gold">院长</span>
+    </div>
+    <div class="title">金融学院（IF）· 院长</div>
+    <div class="dept">摩洛哥经济与财政部下属金融学院 · 负责财政系统公务员培训、绿色金融能力建设</div>
+    <div class="meta">
+      <span>📅 1969年</span>
+      <span>⚡ 最高级别</span>
+      <span class="tag tag-key">培训决策</span>
+    </div>
+  </div>
+
+  <div class="key-person student-card">
+    <div class="name-row">
+      <span class="name">Anouar Latifa</span>
+      <span class="gender gender-f">女</span>
+      <span class="badge badge-gold">35年+经验</span>
+    </div>
+    <div class="title">经济与财政部 · 公共财务主管</div>
+    <div class="dept">负责公共财政管理、财政政策执行、财务报告与监督</div>
+    <div class="meta">
+      <span>📅 1964年</span>
+      <span>⭐ 资深公共财政管理者</span>
+    </div>
+  </div>
+
+  <div class="key-person student-card">
+    <div class="name-row">
+      <span class="name">TAQUAOUA HAMZA</span>
+      <span class="gender gender-m">男</span>
+      <span class="badge badge-green">绿色税收</span>
+    </div>
+    <div class="title">税务总局（DGI）· 所得税立法办公室负责人</div>
+    <div class="dept">负责所得税法规起草、修订和解释，绿色税收优惠政策的制定</div>
+    <div class="meta">
+      <span>📅 1989年</span>
+      <span>⚡ 税收立法核心</span>
+    </div>
+  </div>
+
+  <div class="key-person student-card">
+    <div class="name-row">
+      <span class="name">EL KHADIR EL MEHDI</span>
+      <span class="gender gender-m">男</span>
+      <span class="badge badge-green">绿色债券</span>
+    </div>
+    <div class="title">国库总局（TGR）· 高级经济学家</div>
+    <div class="dept">负责宏观经济分析、公共债务可持续性评估、绿色债券发行</div>
+    <div class="meta">
+      <span>📅 1992年</span>
+      <span>⚡ 可持续金融方向</span>
+    </div>
+  </div>
+
+  <div class="key-person student-card">
+    <div class="name-row">
+      <span class="name">TALBI SAFAA</span>
+      <span class="gender gender-f">女</span>
+      <span class="badge badge-green">绿色保险</span>
+    </div>
+    <div class="title">国库与外资司（DTFE）· 保险处处长</div>
+    <div class="dept">负责保险监管政策制定、保险市场分析、绿色保险与气候风险保险</div>
+    <div class="meta">
+      <span>📅 1985年</span>
+      <span>⚡ 绿色保险核心</span>
+    </div>
+  </div>
+
+  <div class="key-person student-card">
+    <div class="name-row">
+      <span class="name">LAKFIFI BOUCHRA</span>
+      <span class="gender gender-f">女</span>
+      <span class="badge badge-green">绿色预算</span>
+    </div>
+    <div class="title">预算司 · 预算部门</div>
+    <div class="dept">负责国家预算编制、预算执行监督、绿色预算分配（Green Budgeting）</div>
+    <div class="meta">
+      <span>📅 1975年</span>
+      <span>⚡ 25年预算经验</span>
+    </div>
+  </div>
+
+  <!-- ===== 经济与财政部本部 ===== -->
+  <div class="dept-group">
+    <div class="dept-header">🏛 经济与财政部本部 <span class="count">8人</span></div>
+
+    <div class="student-card">
+      <div class="name-row">
+        <span class="name">KERROUMI SAID</span>
+        <span class="gender gender-m">男</span>
+      </div>
+      <div class="title">官员 / 技术人员</div>
+      <div class="dept">摩洛哥经济与财政部</div>
+      <div class="meta">
+        <span>📅 1981年</span>
+        <span>💼 20年+经验</span>
+      </div>
+    </div>
+
+    <div class="student-card">
+      <div class="name-row">
+        <span class="name">SEMLALI ANASS</span>
+        <span class="gender gender-m">男</span>
+      </div>
+      <div class="title">财政部官员</div>
+      <div class="dept">摩洛哥经济与财政部</div>
+      <div class="meta"><span>📅 1988年</span></div>
+    </div>
+
+    <div class="student-card">
+      <div class="name-row">
+        <span class="name">EL BRIGUI AWATIF</span>
+        <span class="gender gender-f">女</span>
+        <span class="tag tag-func">部门负责人</span>
+      </div>
+      <div class="title">部门负责人（会计与投资）</div>
+      <div class="dept">摩洛哥经济与财政部</div>
+      <div class="meta"><span>📅 1988年</span></div>
+    </div>
+
+    <div class="student-card">
+      <div class="name-row">
+        <span class="name">DAREI DRISS</span>
+        <span class="gender gender-m">男</span>
+      </div>
+      <div class="title">行政人员</div>
+      <div class="dept">摩洛哥经济与财政部</div>
+      <div class="meta"><span>📅 2000年</span><span>🎓 最年轻之一</span></div>
+    </div>
+
+    <div class="student-card">
+      <div class="name-row">
+        <span class="name">Kouch Latifa</span>
+        <span class="gender gender-f">女</span>
+      </div>
+      <div class="title">行政人员</div>
+      <div class="dept">摩洛哥经济与财政部</div>
+      <div class="meta"><span>📅 1970年</span></div>
+    </div>
+
+    <div class="student-card">
+      <div class="name-row">
+        <span class="name">TIJANI NADIR</span>
+        <span class="gender gender-m">男</span>
+      </div>
+      <div class="title">行政人员</div>
+      <div class="dept">摩洛哥经济与财政部</div>
+      <div class="meta"><span>📅 1977年</span></div>
+    </div>
+
+    <div class="student-card">
+      <div class="name-row">
+        <span class="name">MOUTAOUAKIL MOHAMED</span>
+        <span class="gender gender-m">男</span>
+      </div>
+      <div class="title">行政人员</div>
+      <div class="dept">摩洛哥经济与财政部</div>
+      <div class="meta"><span>📅 1973年</span></div>
+    </div>
+  </div>
+
+  <!-- ===== DEPF 研究与财务预测司 ===== -->
+  <div class="dept-group">
+    <div class="dept-header">📊 研究与财务预测司（DEPF）<span class="count">3人</span></div>
+
+    <div class="student-card">
+      <div class="name-row">
+        <span class="name">MONSEF SARA</span>
+        <span class="gender gender-f">女</span>
+        <span class="tag tag-func">技术专家</span>
+      </div>
+      <div class="title">状态工程师（统计与经济学）/ 行政官员</div>
+      <div class="dept">经济与财政部 · 研究与财务预测司（DEPF）</div>
+      <div class="dept" style="color:#999;font-size:11px">→ 宏观经济分析、财务预测、经济政策评估</div>
+      <div class="meta"><span>📅 1996年</span></div>
+    </div>
+
+    <div class="student-card">
+      <div class="name-row">
+        <span class="name">ARTIL MOHAMED</span>
+        <span class="gender gender-m">男</span>
+        <span class="tag tag-func">数据科学</span>
+      </div>
+      <div class="title">行政官员兼数据科学国家工程师</div>
+      <div class="dept">经济与财政部 · 研究与财务预测司（DEPF）</div>
+      <div class="dept" style="color:#999;font-size:11px">→ 大数据分析、机器学习在财务预测中的应用</div>
+      <div class="meta"><span>📅 2000年</span><span>🎓 最年轻之一</span></div>
+    </div>
+
+    <div class="student-card">
+      <div class="name-row">
+        <span class="name">BAZINE HASNAA</span>
+        <span class="gender gender-f">女</span>
+      </div>
+      <div class="title">经济研究和预测官员</div>
+      <div class="dept">经济与财政部（可能隶属DEPF）</div>
+      <div class="meta"><span>📅 1989年</span></div>
+    </div>
+  </div>
+
+  <!-- ===== 税务系统 ===== -->
+  <div class="dept-group">
+    <div class="dept-header">🧾 税务系统（DGI + ADII）<span class="count">2人</span></div>
+
+    <div class="student-card">
+      <div class="name-row">
+        <span class="name">KOUNOUH NAYMA</span>
+        <span class="gender gender-f">女</span>
+        <span class="tag tag-func">间接税</span>
+      </div>
+      <div class="title">增值税与非税财政负担负责人</div>
+      <div class="dept">海关与间接税总署（ADII）</div>
+      <div class="dept" style="color:#999;font-size:11px">→ 增值税政策、非税收入、环境税制改革</div>
+      <div class="meta"><span>📅 1980年</span></div>
+    </div>
+  </div>
+
+  <!-- ===== 外汇系统 ===== -->
+  <div class="dept-group">
+    <div class="dept-header">💱 外汇局（Office des Changes）<span class="count">2人</span></div>
+
+    <div class="student-card">
+      <div class="name-row">
+        <span class="name">BELHADDAD MONCIF</span>
+        <span class="gender gender-m">男</span>
+        <span class="tag tag-func">财务管理</span>
+      </div>
+      <div class="title">财务主管</div>
+      <div class="dept">摩洛哥外汇局</div>
+      <div class="dept" style="color:#999;font-size:11px">→ 外汇局财务管理、资金运营、跨境绿色资本流动</div>
+      <div class="meta"><span>📅 1989年</span></div>
+    </div>
+
+    <div class="student-card">
+      <div class="name-row">
+        <span class="name">ZAHRAOUI AMINE</span>
+        <span class="gender gender-m">男</span>
+      </div>
+      <div class="title">监管与培训服务</div>
+      <div class="dept">摩洛哥外汇管理局</div>
+      <div class="meta"><span>📅 1988年</span></div>
+    </div>
+  </div>
+
+  <!-- ===== 国企监管 ===== -->
+  <div class="dept-group">
+    <div class="dept-header">🏗 公共企业与私有化司（DEPP）<span class="count">1人</span></div>
+
+    <div class="student-card">
+      <div class="name-row">
+        <span class="name">EL ABID AMRANI RABI</span>
+        <span class="gender gender-m">男</span>
+      </div>
+      <div class="title">官员 / 技术人员</div>
+      <div class="dept">经济与财政部 · 公共企业与私有化司（DEPP）</div>
+      <div class="dept" style="color:#999;font-size:11px">→ 国有企业监管、ESG投资、绿色转型融资</div>
+      <div class="meta"><span>📅 1984年</span></div>
+    </div>
+  </div>
+
+  <!-- ===== 关联关系说明 ===== -->
+  <div class="related-box">
+    <strong>📌 部门关联说明</strong><br>
+    <strong>DEPF</strong>（研究与财务预测司）→ 宏观经济与绿色金融研究<br>
+    <strong>DTFE + TGR</strong>（国库系统）→ 绿色债券融资与国家现金管理<br>
+    <strong>DGI + ADII</strong>（税务系统）→ 绿色税收与碳税政策<br>
+    <strong>Budget</strong>（预算司）→ 绿色预算分配<br>
+    <strong>Office des Changes</strong>（外汇局）→ 跨境绿色资本流动<br>
+    <strong>DEPP</strong>（公共企业司）→ 国企ESG与绿色转型<br>
+    <strong>IF</strong>（金融学院）→ 绿色金融培训体系建设
+  </div>
+
+</div>
+
+<div class="footer-note">
+  宇守信财税 · 商务对接参考 · 数据来源：研修班学员明细<br>
+  个人联系方式建议通过主办方或研修班直接获取
+</div>
+
+<script>
+function filterStudents(){
+  const q = document.getElementById('searchInput').value.toLowerCase().trim();
+  const cards = document.querySelectorAll('.student-card');
+  const groups = document.querySelectorAll('.dept-group');
+  const keyGroup = document.querySelector('.dept-header[style*="fef3c7"]');
+
+  cards.forEach(c => {
+    if(!q) {c.style.display=''; return}
+    const txt = c.textContent.toLowerCase();
+    c.style.display = txt.includes(q) ? '' : 'none';
+  });
+
+  // hide empty groups
+  document.querySelectorAll('.dept-group, .key-person').forEach(g => {
+    if(!q) {g.style.display=''; return}
+    const visible = Array.from(g.querySelectorAll('.student-card')).some(c => c.style.display!='none');
+    g.style.display = visible ? '' : 'none';
+  });
+}
+</script>
+</body>
+</html>
